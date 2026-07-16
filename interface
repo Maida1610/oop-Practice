@@ -1,0 +1,18 @@
+interface Camera {
+    void takePhoto();
+}
+
+interface Phone {
+    void call();
+}
+
+class SmartPhone implements Camera, Phone {
+
+    public void takePhoto() {
+        System.out.println("Photo Taken");
+    }
+
+    public void call() {
+        System.out.println("Calling...");
+    }
+}
